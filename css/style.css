@@ -116,11 +116,12 @@ footer {
     text-decoration: none;
     color: inherit;
     display: block;
-    transition: transform 0.2s ease;
+    transition: transform 0.2s ease, border-bottom-color 0.2s ease;
 }
 
 .student-card:hover {
-    transform: rotate(5deg) scale(1.05);
+    transform: rotate(3deg) scale(1.05);
+    border-bottom-color: var(--accent-color);
 }
 
 .student-card img {
