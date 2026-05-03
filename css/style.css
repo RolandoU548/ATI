@@ -29,7 +29,7 @@ nav {
 
 .logo {
     color: var(--white);
-    font-size: 36px;
+    font-size: 2.25rem;
     font-weight: 800;
     text-decoration: none;
     display: flex;
@@ -37,7 +37,7 @@ nav {
 }
 
 .logo span {
-    font-size: 16px;
+    font-size: 0.45em;
     font-weight: 400;
     margin: 0 3px;
     text-transform: uppercase;
@@ -56,7 +56,7 @@ nav {
     border: none;
     outline: none;
     width: 300px;
-    font-size: 14px;
+    font-size: 0.875rem;
 }
 
 .search-form button {
@@ -65,7 +65,7 @@ nav {
     color: var(--white);
     border: none;
     cursor: pointer;
-    font-size: 14px;
+    font-size: 0.875rem;
 }
 
 .user-icon {
@@ -81,7 +81,7 @@ footer {
     background-color: var(--grey-100);
     text-align: center;
     padding: 25px;
-    font-size: 13px;
+    font-size: 0.8125rem;
     color: var(--grey-400);
     border-top: 1px solid var(--grey-200);
     margin-top: auto;
@@ -95,7 +95,7 @@ footer {
 }
 
 .index-section h2 {
-    font-size: 26px;
+    font-size: 1.625rem;
     color: var(--grey-800);
     margin-top: 0;
     margin-bottom: 30px;
@@ -120,8 +120,13 @@ footer {
 }
 
 .student-card:hover {
-    transform: rotate(3deg) scale(1.05);
+    transform: rotate(-3deg) scale(1.05);
     border-bottom-color: var(--accent-color);
+}
+
+.student-card picture {
+    display: block;
+    width: 100%;
 }
 
 .student-card img {
@@ -134,8 +139,9 @@ footer {
 
 .student-card-info {
     padding: 15px 20px;
-    font-size: 15px;
+    font-size: 0.9375rem;
 }
+
 
 .profile-section {
     flex: 1;
@@ -157,6 +163,12 @@ footer {
     width: 45%;
     border-right: 8px solid var(--main-color);
     background-color: var(--main-color);
+}
+
+.profile-card-left picture {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .profile-card-left img {
@@ -237,4 +249,107 @@ footer {
 
 .contact a:active {
     color: var(--accent-color);
+}
+
+.menu-icon {
+    display: none;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .search-form input[type="text"] {
+        width: 150px;
+    }
+    header {
+        padding: 15px 30px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    header {
+        padding: 15px 20px;
+    }
+    .search-form {
+        display: none;
+    }
+    .user-icon {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .profile-card {
+        flex-direction: column;
+    }
+    .profile-card-left, .profile-card-right {
+        width: 100%;
+        border-right: none;
+    }
+    .profile-card-left {
+        border-bottom: 8px solid var(--main-color);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    .student-card img {
+        height: 150px;
+    }
+    .student-card-info {
+        padding: 10px 10px;
+        font-size: 0.8125rem;
+    }
+    header {
+        padding: 15px 15px;
+    }
+    .logo {
+        font-size: 1.5rem;
+    }
+    .search-form {
+        display: none;
+    }
+    .user-icon {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .profile-card {
+        flex-direction: column;
+    }
+    .profile-card-left, .profile-card-right {
+        width: 100%;
+        border-right: none;
+    }
+    .profile-card-left {
+        border-bottom: 8px solid var(--main-color);
+    }
+    .profile-card-right {
+        padding: 25px 20px;
+    }
+    .profile-card-right h1 {
+        text-align: center;
+        font-size: 1.8rem;
+    }
+    .index-section, .profile-section {
+        padding: 20px 15px;
+    }
 }

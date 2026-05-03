@@ -17,24 +17,30 @@
         <nav>
             <a href="../index.html" class="logo">ATI<span>[UCV]</span>Log</a>
             <form class="search-form">
-                <input type="text" placeholder="Nombre...">
+                <input type="text" name="search" id="search" placeholder="Nombre...">
                 <button type="button">Buscar</button>
             </form>
             <img src="../icon/userIcon.svg" alt="Usuario" class="user-icon">
+            <img src="../icon/menuIcon.svg" alt="Menú" class="menu-icon">
         </nav>
     </header>
 
     <section class="profile-section">
         <div class="profile-card">
             <div class="profile-card-left">
-                <img src="31404213.png" alt="Foto de perfil">
+                <picture>
+                    <source media="(min-width: 769px)" srcset="31404213Big.png">
+                    <img src="31404213Small.png" alt="Foto de perfil" class="my-profile-img">
+                </picture>
             </div>
             <div class="profile-card-right">
                 <h1>Rolando Uzcátegui</h1>
 
                 <p class="bio">
-                    Soy estudiante de Computación, apasionado por el desarrollo web y el diseño de interfaces. Me encanta
-                    resolver problemas complejos y aprender sobre nuevas tecnologías. Siempre estoy buscando retos que me
+                    Soy estudiante de Computación, apasionado por el desarrollo web y el diseño de interfaces. Me
+                    encanta
+                    resolver problemas complejos y aprender sobre nuevas tecnologías. Siempre estoy buscando retos que
+                    me
                     permitan crecer profesionalmente y aportar valor. En mi tiempo libre, disfruto explorando nuevos
                     hobbies.
                 </p>
