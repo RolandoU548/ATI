@@ -12,9 +12,25 @@ configScript.onload = () => {
     logoLink.innerHTML = `${config.site[0]}<span>${config.site[1]}</span>${config.site[2]}`;
     logoLink.href = `index.html?lang=${lang}`;
     
-    document.getElementById("search").placeholder = config.name + "...";
-    document.querySelector(".search-form button").textContent = config.search;
+    const searchInput = document.getElementById("search");
+    searchInput.placeholder = config.name + "...";
+    
+    const searchFormBtn = document.querySelector(".search-form button");
+    searchFormBtn.textContent = config.search;
+    
     document.querySelector("footer").innerHTML = config.copyRight;
+
+    const performSearch = () => {
+        window.location.href = `index.html?lang=${lang}&search=${encodeURIComponent(searchInput.value)}`;
+    };
+
+    const searchForm = document.querySelector(".search-form");
+    searchForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        performSearch();
+    });
+
+    searchFormBtn.addEventListener("click", performSearch);
 
     if (ci) {
         const profileScript = document.createElement("script");
