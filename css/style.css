@@ -353,3 +353,23 @@ footer {
         padding: 20px 15px;
     }
 }
+
+@media (max-width: 768px) {
+    nav.menu-open {
+        flex-wrap: wrap;
+    }
+    nav.menu-open .search-form {
+        display: flex;
+        width: 100%;
+        margin-left: 0;
+        margin-top: 15px;
+        order: 3;
+    }
+    nav.menu-open .search-form input[type="text"] {
+        flex: 1;
+        width: auto;
+    }
+    nav.menu-open .user-icon {
+        display: block;
+    }
+}

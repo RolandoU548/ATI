@@ -66,4 +66,8 @@ configScript.onload = () => {
     searchForm.addEventListener("submit", (e) => {
         e.preventDefault();
     });
+    
+    document.querySelector(".menu-icon").addEventListener("click", () => {
+        document.querySelector("nav").classList.toggle("menu-open");
+    });
 };

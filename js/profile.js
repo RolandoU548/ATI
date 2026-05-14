@@ -75,4 +75,8 @@ configScript.onload = () => {
             document.querySelector(".contact p").textContent = config.email.split("[email]")[0];
         };
     }
+    
+    document.querySelector(".menu-icon").addEventListener("click", () => {
+        document.querySelector("nav").classList.toggle("menu-open");
+    });
 };
