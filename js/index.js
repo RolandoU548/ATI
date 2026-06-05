@@ -9,7 +9,7 @@ document.head.appendChild(configScript);
 
 configScript.onload = () => {
     const logoLink = document.querySelector(".logo");
-    logoLink.innerHTML = `${config.site[0]}<span>${config.site[1]}</span>${config.site[2]}`;
+    logoLink.innerHTML = `${config.site[0]}<span class="logo-accent">${config.site[1]}</span>${config.site[2]}`;
     logoLink.href = `index.html?lang=${lang}`;
     
     const searchInput = document.getElementById("search");

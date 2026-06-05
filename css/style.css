@@ -36,7 +36,7 @@ nav {
     align-items: flex-end;
 }
 
-.logo span {
+.logo-accent {
     font-size: 0.45em;
     font-weight: 400;
     margin: 0 3px;
@@ -51,7 +51,7 @@ nav {
     overflow: hidden;
 }
 
-.search-form input[type="text"] {
+.search-input {
     padding: 12px 15px;
     border: none;
     outline: none;
@@ -59,7 +59,7 @@ nav {
     font-size: 0.875rem;
 }
 
-.search-form button {
+.search-button {
     padding: 12px 25px;
     background-color: var(--accent-color);
     color: var(--white);
@@ -117,6 +117,7 @@ footer {
     color: inherit;
     display: block;
     transition: transform 0.2s ease, border-bottom-color 0.2s ease;
+    will-change: transform;
 }
 
 .student-card:hover {
@@ -269,9 +270,11 @@ footer {
         grid-template-columns: repeat(3, 1fr);
         gap: 20px;
     }
-    .search-form input[type="text"] {
+
+    .search-input {
         width: 150px;
     }
+
     header {
         padding: 15px 30px;
     }
@@ -281,25 +284,33 @@ footer {
     .grid-container {
         grid-template-columns: repeat(2, 1fr);
     }
+
     header {
         padding: 15px 20px;
     }
+
     .search-form {
         display: none;
     }
+
     .user-icon {
         display: none;
     }
+
     .menu-icon {
         display: block;
     }
+
     .profile-card {
         flex-direction: column;
     }
-    .profile-card-left, .profile-card-right {
+
+    .profile-card-left,
+    .profile-card-right {
         width: 100%;
         border-right: none;
     }
+
     .profile-card-left {
         border-bottom: 8px solid var(--main-color);
     }
@@ -310,46 +321,61 @@ footer {
         grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
+
     .student-card img {
         height: 150px;
     }
+
     .student-card-info {
         padding: 10px 10px;
         font-size: 0.8125rem;
     }
+
     header {
         padding: 15px 15px;
     }
+
     .logo {
         font-size: 1.5rem;
     }
+
     .search-form {
         display: none;
     }
+
     .user-icon {
         display: none;
     }
+
     .menu-icon {
         display: block;
     }
+
     .profile-card {
         flex-direction: column;
     }
-    .profile-card-left, .profile-card-right {
+
+    .profile-card-left,
+    .profile-card-right {
         width: 100%;
         border-right: none;
     }
+
     .profile-card-left {
         border-bottom: 8px solid var(--main-color);
     }
+
     .profile-card-right {
         padding: 25px 20px;
     }
+
     .profile-card-right h1 {
         text-align: center;
         font-size: 1.8rem;
     }
-    .index-section, .profile-section {
+
+    .index-section,
+    .profile-section {
         padding: 20px 15px;
     }
 }
@@ -358,6 +384,7 @@ footer {
     nav.menu-open {
         flex-wrap: wrap;
     }
+
     nav.menu-open .search-form {
         display: flex;
         width: 100%;
@@ -365,10 +392,12 @@ footer {
         margin-top: 15px;
         order: 3;
     }
-    nav.menu-open .search-form input[type="text"] {
+
+    nav.menu-open .search-input {
         flex: 1;
         width: auto;
     }
+
     nav.menu-open .user-icon {
         display: block;
     }
